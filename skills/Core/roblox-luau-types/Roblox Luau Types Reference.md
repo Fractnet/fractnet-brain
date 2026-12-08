@@ -6,7 +6,7 @@ sources:
   - https://raw.githubusercontent.com/Kampfkarren/kampfkarren-luau-guidelines/main/README.md
 ---
 
-# Luau Type System: Full Reference
+# Luau Type System: Full Reference
 
 > Navigation: [[skills/Core/Core Skills|Core Skills]] | [[skills/Core/roblox-luau-types/Roblox Luau Types|Quick note]]
 

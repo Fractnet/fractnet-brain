@@ -7,7 +7,7 @@ sources:
   - https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/libraries/vector.yaml
 ---
 
-# Luau Core Language: Full Reference
+# Luau Core Language: Full Reference
 
 > Navigation: [[skills/Core/Core Skills|Core Skills]] | [[skills/Core/roblox-luau-core/Roblox Luau Core|Quick note]]
 

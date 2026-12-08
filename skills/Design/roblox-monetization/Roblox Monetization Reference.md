@@ -14,7 +14,7 @@ sources:
   - original
 ---
 
-# roblox monetization: full reference
+# roblox monetization: full reference
 
 > Navigation: [[skills/Design/Design Skills|Design Skills]] | [[skills/Design/roblox-monetization/Roblox Monetization|Quick note]]
 

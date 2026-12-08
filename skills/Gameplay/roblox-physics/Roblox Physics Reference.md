@@ -7,7 +7,7 @@ sources:
   - https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/WorldRoot.yaml
 ---
 
-# Roblox Physics & Constraints: Full Reference
+# Roblox Physics & Constraints: Full Reference
 
 > Navigation: [[skills/Gameplay/Gameplay Skills|Gameplay Skills]] | [[skills/Gameplay/roblox-physics/Roblox Physics|Quick note]]
 

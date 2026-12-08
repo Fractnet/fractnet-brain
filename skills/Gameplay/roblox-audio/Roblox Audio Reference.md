@@ -9,7 +9,7 @@ sources:
   - https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/Sound.yaml
 ---
 
-# Roblox Audio: Full Reference
+# Roblox Audio: Full Reference
 
 > Navigation: [[skills/Gameplay/Gameplay Skills|Gameplay Skills]] | [[skills/Gameplay/roblox-audio/Roblox Audio|Quick note]]
 

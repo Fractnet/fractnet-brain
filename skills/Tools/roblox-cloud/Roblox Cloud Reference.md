@@ -11,7 +11,7 @@ sources:
   - https://devforum.roblox.com/t/test-ads-manager-api-now-on-open-cloud/4766543
 ---
 
-# Roblox Open Cloud: Full Reference
+# Roblox Open Cloud: Full Reference
 
 > Navigation: [[skills/Tools/Tools Skills|Tools Skills]] | [[skills/Tools/roblox-cloud/Roblox Cloud|Quick note]]
 

@@ -14,7 +14,7 @@ sources:
   - https://create.roblox.com/docs/ui/ui-drag-detectors
 ---
 
-# Roblox Input: Full Reference
+# Roblox Input: Full Reference
 
 > Navigation: [[skills/Gameplay/Gameplay Skills|Gameplay Skills]] | [[skills/Gameplay/roblox-input/Roblox Input|Quick note]]
 

@@ -5,7 +5,7 @@ sources:
   - original
 ---
 
-# Roblox NPC & AI: Full Reference
+# Roblox NPC & AI: Full Reference
 
 > Navigation: [[skills/Gameplay/Gameplay Skills|Gameplay Skills]] | [[skills/Gameplay/roblox-npc-ai/Roblox NPC AI|Quick note]]
 

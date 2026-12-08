@@ -7,7 +7,7 @@ sources:
   - https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/WorldRoot.yaml
 ---
 
-# Roblox Camera: Full Reference
+# Roblox Camera: Full Reference
 
 > Navigation: [[skills/Gameplay/Gameplay Skills|Gameplay Skills]] | [[skills/Gameplay/roblox-camera/Roblox Camera|Quick note]]
 

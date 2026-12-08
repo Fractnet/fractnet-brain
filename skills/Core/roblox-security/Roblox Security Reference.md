@@ -12,7 +12,7 @@ sources:
   - https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/SocialService.yaml
 ---
 
-# Roblox Security & Anti-Exploit
+# Roblox Security & Anti-Exploit
 
 > Navigation: [[skills/Core/Core Skills|Core Skills]] | [[skills/Core/roblox-security/Roblox Security|Quick note]]
 

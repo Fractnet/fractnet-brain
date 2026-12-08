@@ -5,7 +5,7 @@ sources:
   - https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/environment/post-processing-effects.md
 ---
 
-# Roblox Lighting & Atmosphere
+# Roblox Lighting & Atmosphere
 
 > Navigation: [[skills/Gameplay/Gameplay Skills|Gameplay Skills]] | [[skills/Gameplay/roblox-lighting/Roblox Lighting|Quick note]]
 

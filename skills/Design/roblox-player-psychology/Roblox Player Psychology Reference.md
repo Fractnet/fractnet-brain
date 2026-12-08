@@ -4,7 +4,7 @@ sources:
   - https://create.roblox.com/docs/production/monetization/paid-random-items
 ---
 
-# Roblox Player Psychology: Full Reference
+# Roblox Player Psychology: Full Reference
 
 > Navigation: [[skills/Design/Design Skills|Design Skills]] | [[skills/Design/roblox-player-psychology/Roblox Player Psychology|Quick note]]
 
