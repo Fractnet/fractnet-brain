@@ -29,28 +29,28 @@
       }
     },
     {
-      "query": "path:roblox-brain/Design  ",
+      "query": "path:skills/Design  ",
       "color": {
         "a": 1,
         "rgb": 1935112
       }
     },
     {
-      "query": "path:roblox-brain/Gameplay  ",
+      "query": "path:skills/Gameplay  ",
       "color": {
         "a": 1,
         "rgb": 12583157
       }
     },
     {
-      "query": "path:roblox-brain/Tools  ",
+      "query": "path:skills/Tools  ",
       "color": {
         "a": 1,
         "rgb": 5419488
       }
     },
     {
-      "query": "path:roblox-brain/Packages  ",
+      "query": "path:skills/Packages  ",
       "color": {
         "a": 1,
         "rgb": 5395168

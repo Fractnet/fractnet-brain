@@ -24,11 +24,11 @@ Studio conventions, types and project standards live in each repo's `AGENTS.md` 
 
 | Request involves | Load |
 | --- | --- |
-| Luau, architecture, networking, security, persistence, cross-server state, performance | [[roblox-brain/Core/Core Skills|Core Skills]] |
-| Building, physics, NPCs, cameras, input, GUI, animation, VFX, lighting, audio, localization | [[roblox-brain/Gameplay/Gameplay Skills|Gameplay Skills]] |
-| Game loops, psychology, discovery, retention, analytics, economy design, monetization | [[roblox-brain/Design/Design Skills|Design Skills]] |
-| Studio access, Rojo, package managers, linting, CI, Open Cloud, publishing | [[roblox-brain/Tools/Tools Skills|Tools Skills]] |
-| Frameworks, third-party libraries, package APIs, migrations | [[roblox-brain/Packages/Packages|Packages]] |
+| Luau, architecture, networking, security, persistence, cross-server state, performance | [[skills/Core/Core Skills|Core Skills]] |
+| Building, physics, NPCs, cameras, input, GUI, animation, VFX, lighting, audio, localization | [[skills/Gameplay/Gameplay Skills|Gameplay Skills]] |
+| Game loops, psychology, discovery, retention, analytics, economy design, monetization | [[skills/Design/Design Skills|Design Skills]] |
+| Studio access, Rojo, package managers, linting, CI, Open Cloud, publishing | [[skills/Tools/Tools Skills|Tools Skills]] |
+| Frameworks, third-party libraries, package APIs, migrations | [[skills/Packages/Packages|Packages]] |
 
 ## Context budget
 
