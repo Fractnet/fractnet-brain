@@ -1,0 +1,72 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#Main",
+      "color": {
+        "a": 1,
+        "rgb": 16711680
+      }
+    },
+    {
+      "query": "path:Core",
+      "color": {
+        "a": 1,
+        "rgb": 16761692
+      }
+    },
+    {
+      "query": "path:roblox-core  ",
+      "color": {
+        "a": 1,
+        "rgb": 16761692
+      }
+    },
+    {
+      "query": "path:roblox-brain/Design  ",
+      "color": {
+        "a": 1,
+        "rgb": 1935112
+      }
+    },
+    {
+      "query": "path:roblox-brain/Gameplay  ",
+      "color": {
+        "a": 1,
+        "rgb": 12583157
+      }
+    },
+    {
+      "query": "path:roblox-brain/Tools  ",
+      "color": {
+        "a": 1,
+        "rgb": 5419488
+      }
+    },
+    {
+      "query": "path:roblox-brain/Packages  ",
+      "color": {
+        "a": 1,
+        "rgb": 5395168
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": -1.1,
+  "nodeSizeMultiplier": 0.869658536585366,
+  "lineSizeMultiplier": 1.11441951219512,
+  "collapse-forces": false,
+  "centerStrength": 0.781463414634146,
+  "repelStrength": 17.5186205489236,
+  "linkStrength": 1,
+  "linkDistance": 30,
+  "scale": 0.16348370567220263,
+  "close": true
+}
