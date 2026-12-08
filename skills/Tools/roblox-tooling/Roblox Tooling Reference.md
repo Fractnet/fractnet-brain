@@ -23,7 +23,7 @@ sources:
   - original
 ---
 
-# roblox tooling: full reference
+# roblox tooling: full reference
 
 > Navigation: [[skills/Tools/Tools Skills|Tools Skills]] | [[skills/Tools/roblox-tooling/Roblox Tooling|Quick note]]
 
@@ -218,14 +218,14 @@ These behaviors are verified against Wally 0.3.2 source ([resolution.rs](https:/
 
 Aftman is archived and should be treated as legacy compatibility. If an existing repository already uses `aftman.toml`, keep its versions pinned and avoid an unrelated migration during feature work. For a new project, lead with Rokit (or the project's existing manager); Rokit is compatible with existing `aftman.toml` and `foreman.toml` projects.
 
-An existing Aftman manifest can look like this (example pins, verified current as of 2026-10):
+An existing Aftman manifest can look like this (example pins, verified current as of 2026-12):
 ```toml
 [tools]
 rojo = "rojo-rbx/rojo@7.7.1"
 wally = "UpliftGames/wally@0.3.2"
-selene = "kampfkarren/selene@0.32.0"
-stylua = "JohnnyMorganz/StyLua@2.5.2"
-lune = "lune-org/lune@0.10.5"
+selene = "kampfkarren/selene@0.33.0"
+stylua = "JohnnyMorganz/StyLua@2.6.0"
+lune = "lune-org/lune@0.11.2"
 ```
 
 Use versions tested by the repository. Update them deliberately, review generated lockfile changes, and record compatibility failures rather than silently floating to the newest release.
