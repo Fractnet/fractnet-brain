@@ -7,7 +7,7 @@ sources:
   - original
 ---
 
-# Roblox Studio MCP: Full Reference
+# Roblox Studio MCP: Full Reference
 
 > Navigation: [[skills/Tools/Tools Skills|Tools Skills]] | [[skills/Tools/roblox-studio-mcp/Roblox Studio MCP|Quick note]]
 

@@ -10,7 +10,7 @@ sources:
   - https://create.roblox.com/docs/scripting/multithreading
 ---
 
-# Roblox Performance: Full Reference
+# Roblox Performance: Full Reference
 
 > Navigation: [[skills/Core/Core Skills|Core Skills]] | [[skills/Core/roblox-performance/Roblox Performance|Quick note]]
 

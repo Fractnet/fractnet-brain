@@ -10,7 +10,7 @@ sources:
   - original
 ---
 
-# roblox networking: full reference
+# roblox networking: full reference
 
 > Navigation: [[skills/Core/Core Skills|Core Skills]] | [[skills/Core/roblox-networking/Roblox Networking|Quick note]]
 

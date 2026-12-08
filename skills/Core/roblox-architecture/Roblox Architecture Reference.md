@@ -9,7 +9,7 @@ sources:
   - original
 ---
 
-# Roblox Architecture: Full Reference
+# Roblox Architecture: Full Reference
 
 > Navigation: [[skills/Core/Core Skills|Core Skills]] | [[skills/Core/roblox-architecture/Roblox Architecture|Quick note]]
 

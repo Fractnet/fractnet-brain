@@ -3,7 +3,7 @@ sources:
   - original
 ---
 
-# Collaboration Mode: Worked Examples
+# Collaboration Mode: Worked Examples
 
 > Navigation: [[skills/Core/Core Skills|Core Skills]] | [[skills/Core/roblox-collaboration-mode/Collaboration Mode|Quick note]]
 

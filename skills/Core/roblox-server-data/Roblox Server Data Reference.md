@@ -10,7 +10,7 @@ sources:
   - original
 ---
 
-# Roblox Server & Shared Data: Full Reference
+# Roblox Server & Shared Data: Full Reference
 
 > Navigation: [[skills/Core/Core Skills|Core Skills]] | [[skills/Core/roblox-server-data/Roblox Server Data|Quick note]]
 

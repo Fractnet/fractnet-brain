@@ -8,7 +8,7 @@ sources:
   - https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/classes/DataModel.yaml
 ---
 
-# Roblox Publish Checklist: Full Reference
+# Roblox Publish Checklist: Full Reference
 
 > Navigation: [[skills/Tools/Tools Skills|Tools Skills]] | [[skills/Tools/roblox-publish-checklist/Roblox Publish Checklist|Quick note]]
 

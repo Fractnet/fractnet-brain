@@ -9,7 +9,7 @@ sources:
   - https://about.roblox.com/newsroom/2025/09/roblox-moments-user-generated-discovery
 ---
 
-# Roblox Game Design Fundamentals: Full Reference
+# Roblox Game Design Fundamentals: Full Reference
 
 > Navigation: [[skills/Design/Design Skills|Design Skills]] | [[skills/Design/roblox-game-design/Roblox Game Design|Quick note]]
 

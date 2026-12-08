@@ -5,7 +5,7 @@ sources:
   - https://create.roblox.com/docs/reference/engine/classes/Player
 ---
 
-# Roblox Localization: Full Reference
+# Roblox Localization: Full Reference
 
 > Navigation: [[skills/Gameplay/Gameplay Skills|Gameplay Skills]] | [[skills/Gameplay/roblox-localization/Roblox Localization|Quick note]]
 
