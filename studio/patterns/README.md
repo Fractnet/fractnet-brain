@@ -2,6 +2,10 @@
 
 Outputs Fract approved, kept so agents can repeat them instead of being re-taught. One file per pattern: `<kebab-slug>.md`.
 
+## Entries
+
+- [[studio/patterns/game-teardown-grid|game-teardown-grid]]: grid to compare a niche's top games and pick the ~20% we change, for one ideal player.
+
 Game agents cannot edit the brain. They put a `Pattern for brain` section in their handoff note; brain upkeep copies it here.
 
 ```md
