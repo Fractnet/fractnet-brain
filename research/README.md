@@ -90,6 +90,7 @@ Naming: lowercase kebab-case slug of the topic, no dates or channel names in the
 - [[research/videos/rewarded-video-ads-reporting|rewarded-video-ads-reporting]]: Roblox Creators. Rewarded video only: tune opt-in and frequency, keep reward rate 90%+, use the forecast tool. 6/10.
 - [[research/videos/tiktok-game-promotion|tiktok-game-promotion]]: janisjanis01. New TikTok account got no reach, edited shorts flagged unoriginal; ~9.7K views, a few players. 4/10.
 - [[research/sources/ads-manager-earnings-roas|ads-manager-earnings-roas]]: Roblox DevForum. Earnings objective + 30-day ROAS (ARPU ≥6 R$); +14% plays, +10% D7; costs disputed. 8/10.
+- [[research/sources/evergreen-vs-breakout-liveops-comparison|evergreen-vs-breakout-liveops-comparison]]: Report via Fract. Breakout-fast first 5 s plus an evergreen day-7 meta planned pre-launch; weekly patches for 60 days; figures unverified. 6/10.
 
 ## Video template
 
