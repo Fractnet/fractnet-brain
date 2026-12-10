@@ -19,3 +19,14 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Third-party content: fwjelaa vault
+
+Files whose front matter says `source: fwjelaa vault` (mostly named
+`... - fwjelaa Reference.md`) are condensed and adapted from the "fwjelaa vault"
+0.1.0 by fwjelaa, licensed under Creative Commons Attribution 4.0 International
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Changes: notes condensed to their rules and fixes, reorganised into this vault's
+skills, and edited. Facts are dated October 2026 and come without warranty.

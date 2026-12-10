@@ -6,6 +6,7 @@ last_reviewed: 2026-07-26
 # Roblox Lighting
 
 > Reference: [[skills/Gameplay/roblox-lighting/Roblox Lighting Reference|Full reference]]
+> More: [[skills/Gameplay/roblox-lighting/Roblox Lighting - fwjelaa Reference|fwjelaa]]
 ## Quick Reference
 
 ### Lighting Service

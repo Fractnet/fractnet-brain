@@ -12,6 +12,8 @@ Load the smallest matching quick note. Open its linked reference only when the q
 | Quick note | Load for |
 | --- | --- |
 | [[skills/Gameplay/roblox-building/Roblox Building|Building]] | Geometry, maps, props, generated assets, terrain, placement, and build verification |
+| [[skills/Gameplay/roblox-modeling/Roblox Modeling|Modeling]] | Blender export, mesh budgets, textures, collision, stylised and voxel modelling, UGC |
+| [[skills/Gameplay/roblox-gameplay-systems/Roblox Gameplay Systems|Gameplay Systems]] | Combat, damage, quests, progression, rounds, shops, codes, rewards, leaderboards, genre systems, 2D |
 | [[skills/Gameplay/roblox-physics/Roblox Physics|Physics]] | Constraints, vehicles, ragdolls, projectiles, assemblies, and network ownership |
 | [[skills/Gameplay/roblox-npc-ai/Roblox NPC AI|NPC AI]] | Pathfinding, state machines, perception, spawning, lifecycle, and ownership |
 | [[skills/Gameplay/roblox-camera/Roblox Camera|Camera]] | Camera modes, CFrame math, controllers, cutscenes, mouse-look, and screen shake |

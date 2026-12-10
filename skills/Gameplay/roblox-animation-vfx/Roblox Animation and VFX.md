@@ -6,6 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Animation and VFX
 
 > Reference: [[skills/Gameplay/roblox-animation-vfx/Roblox Animation and VFX Reference|Full reference]]
+> More: [[skills/Gameplay/roblox-animation-vfx/Roblox Animation and VFX - Animation fwjelaa Reference|Animation fwjelaa]] · [[skills/Gameplay/roblox-animation-vfx/Roblox Animation and VFX - Game Feel fwjelaa Reference|Game Feel fwjelaa]] · [[skills/Gameplay/roblox-animation-vfx/Roblox Animation and VFX - VFX fwjelaa Reference|VFX fwjelaa]]
 ## Quick Reference
 
 - Load tracks through an `Animator` on a `Humanoid` or `AnimationController`; set `AnimationTrack.Priority` deliberately.

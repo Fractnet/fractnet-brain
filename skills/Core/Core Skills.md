@@ -20,6 +20,7 @@ Load the smallest matching quick note. Open its linked reference only when the q
 | [[skills/Core/roblox-data/Roblox Data|Player Data]] | DataStore persistence, schemas, migrations, retries, sessions, and request budgets |
 | [[skills/Core/roblox-server-data/Roblox Server Data|Server Data]] | Ordered stores, MessagingService, MemoryStore, global state, and cross-server coordination |
 | [[skills/Core/roblox-performance/Roblox Performance|Performance]] | Profiling, runtime budgets, pooling, streaming, rendering, and mobile optimization |
+| [[skills/Core/roblox-debugging/Roblox Debugging|Debugging]] | Bugs by symptom, debugging method, desync, races, live servers, testing and QA |
 | [[skills/Core/roblox-collaboration-mode/Collaboration Mode|Collaboration Mode]] | High-risk, ambiguous, destructive, or coordination-heavy Roblox work |
 
 Return to [[Main|Main Router]].

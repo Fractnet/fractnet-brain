@@ -6,6 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Networking
 
 > Reference: [[skills/Core/roblox-networking/Roblox Networking Reference|Full reference]]
+> More: [[skills/Core/roblox-networking/Roblox Networking - fwjelaa Reference|fwjelaa]]
 ## Quick Reference
 
 - Every client argument is attacker-controlled; validate type, size, ownership, state, distance, cooldown on the server.

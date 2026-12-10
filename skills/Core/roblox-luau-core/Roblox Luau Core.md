@@ -6,6 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Luau Core
 
 > Reference: [[skills/Core/roblox-luau-core/Roblox Luau Core Reference|Full reference]]
+> More: [[skills/Core/roblox-luau-core/Roblox Luau Core - Engine Cards Reference|Engine Cards]] · [[skills/Core/roblox-luau-core/Roblox Luau Core - fwjelaa Reference|fwjelaa]]
 ## When to Load
 
 Load for Luau semantics and JS/Python translation. Types: [[skills/Core/roblox-luau-types/Roblox Luau Types|roblox-luau-types]]; lifecycle: [[skills/Core/roblox-luau-patterns/Roblox Luau Patterns|roblox-luau-patterns]]; engine APIs: domain skills.

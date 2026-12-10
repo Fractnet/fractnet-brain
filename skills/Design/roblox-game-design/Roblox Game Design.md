@@ -6,6 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Game Design
 
 > Reference: [[skills/Design/roblox-game-design/Roblox Game Design Reference|Full reference]]
+> More: [[skills/Design/roblox-game-design/Roblox Game Design - Concept Selection Reference|Concept Selection]] · [[skills/Design/roblox-game-design/Roblox Game Design - Core Concepts Reference|Core Concepts]] · [[skills/Design/roblox-game-design/Roblox Game Design - Genre Playbooks Reference|Genre Playbooks]] · [[skills/Design/roblox-game-design/Roblox Game Design - Level and Narrative Reference|Level and Narrative]] · [[skills/Design/roblox-game-design/Roblox Game Design - Player QoL Reference|Player QoL]] · [[skills/Design/roblox-game-design/Roblox Game Design - Teardowns Reference|Teardowns]] · [[skills/Design/roblox-game-design/Roblox Game Design - fwjelaa Reference|fwjelaa]]
 ## When to Load
 
 Load for the structural craft of a Roblox experience: core loop and meta-game architecture, tutorial/FTUE structure, level design, economy design, retention-phase planning, juice/game feel, Bartle balance, grind avoidance, Today's Picks or Moments readiness. Route elsewhere: metrics/discovery → [[skills/Design/roblox-growth-design/Roblox Growth Design|roblox-growth-design]]; persuasion/pricing → [[skills/Design/roblox-player-psychology/Roblox Player Psychology|roblox-player-psychology]]; VFX → [[skills/Gameplay/roblox-animation-vfx/Roblox Animation and VFX|roblox-animation-vfx]]; economy telemetry → [[skills/Design/roblox-analytics/Roblox Analytics|roblox-analytics]].

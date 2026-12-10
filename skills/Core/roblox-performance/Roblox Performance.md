@@ -6,6 +6,7 @@ last_reviewed: 2026-10-02
 # Roblox Performance
 
 > Reference: [[skills/Core/roblox-performance/Roblox Performance Reference|Full reference]]
+> More: [[skills/Core/roblox-performance/Roblox Performance - fwjelaa Reference|fwjelaa]]
 ## When to Load
 
 Use for profiling and performance budgets. Pooling and lifecycle patterns: [[skills/Core/roblox-luau-patterns/Roblox Luau Patterns|roblox-luau-patterns]].

@@ -6,6 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Audio
 
 > Reference: [[skills/Gameplay/roblox-audio/Roblox Audio Reference|Full reference]]
+> More: [[skills/Gameplay/roblox-audio/Roblox Audio - fwjelaa Reference|fwjelaa]]
 ## Quick Reference
 
 **Two Systems**: Legacy (`Sound`/`SoundGroup`/`SoundEffect`): simpler. New modular (`AudioPlayer`/`AudioEmitter`/`Wire`/`AudioDeviceOutput`): preferred for new projects, required for voice chat.

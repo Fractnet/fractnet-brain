@@ -6,6 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Publish Checklist
 
 > Reference: [[skills/Tools/roblox-publish-checklist/Roblox Publish Checklist Reference|Full reference]]
+> More: [[skills/Tools/roblox-publish-checklist/Roblox Publish Checklist - Platform Rules Reference|Platform Rules]]
 ## Quick Reference
 
 ### 1. Define the release

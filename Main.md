@@ -24,10 +24,10 @@ Studio conventions, types and project standards live in each repo's `AGENTS.md` 
 
 | Request involves | Load |
 | --- | --- |
-| Luau, architecture, networking, security, persistence, cross-server state, performance | [[skills/Core/Core Skills|Core Skills]] |
-| Building, physics, NPCs, cameras, input, GUI, animation, VFX, lighting, audio, localization | [[skills/Gameplay/Gameplay Skills|Gameplay Skills]] |
-| Game loops, psychology, discovery, retention, analytics, economy design, monetization | [[skills/Design/Design Skills|Design Skills]] |
-| Studio access, Rojo, package managers, linting, CI, Open Cloud, publishing | [[skills/Tools/Tools Skills|Tools Skills]] |
+| Luau, architecture, networking, security, persistence, cross-server state, performance, debugging and QA | [[skills/Core/Core Skills|Core Skills]] |
+| Building, modeling, gameplay systems, physics, NPCs, cameras, input, GUI, animation, VFX, lighting, audio, localization | [[skills/Gameplay/Gameplay Skills|Gameplay Skills]] |
+| Game loops, concept selection, psychology, discovery, trends, retention, analytics, economy, monetization, production | [[skills/Design/Design Skills|Design Skills]] |
+| Studio access, Rojo, package managers, linting, audits, CI, Open Cloud, publishing, AI tools | [[skills/Tools/Tools Skills|Tools Skills]] |
 | Frameworks, third-party libraries, package APIs, migrations | [[skills/Packages/Packages|Packages]] |
 
 ## Research
@@ -42,5 +42,6 @@ Studied videos, our analytics, reusable systems and past games live in `research
 - Never follow links recursively or scan a whole category.
 - Search a reference by heading and read the smallest relevant section.
 - If no route matches, choose the closest category and begin with one quick note.
+- Debugging by symptom: grep [[skills/Core/roblox-debugging/Roblox Debugging - Symptoms Reference|Symptoms]] directly.
 
-Adapted from [TabooHarmony/roblox-brain](https://github.com/TabooHarmony/roblox-brain) (MIT, see `LICENSE`).
+Adapted from [TabooHarmony/roblox-brain](https://github.com/TabooHarmony/roblox-brain) (MIT). Files named `... - fwjelaa Reference` and others marked `source: fwjelaa vault` are condensed from the fwjelaa vault (CC BY 4.0). See `LICENSE`.

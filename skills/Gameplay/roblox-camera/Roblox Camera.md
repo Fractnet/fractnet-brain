@@ -6,6 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Camera
 
 > Reference: [[skills/Gameplay/roblox-camera/Roblox Camera Reference|Full reference]]
+> More: [[skills/Gameplay/roblox-camera/Roblox Camera - fwjelaa Reference|fwjelaa]]
 ## Quick Reference
 
 **The Camera**: `workspace.CurrentCamera`: one per client. Set `CameraType = Scriptable` to disable defaults and take full control. Without it, defaults overwrite your CFrame every frame.

@@ -6,6 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Physics
 
 > Reference: [[skills/Gameplay/roblox-physics/Roblox Physics Reference|Full reference]]
+> More: [[skills/Gameplay/roblox-physics/Roblox Physics - fwjelaa Reference|fwjelaa]]
 ## Quick Reference
 
 ### Constraint Types
