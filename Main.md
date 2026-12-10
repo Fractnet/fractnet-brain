@@ -30,6 +30,10 @@ Studio conventions, types and project standards live in each repo's `AGENTS.md` 
 | Studio access, Rojo, package managers, linting, CI, Open Cloud, publishing | [[skills/Tools/Tools Skills|Tools Skills]] |
 | Frameworks, third-party libraries, package APIs, migrations | [[skills/Packages/Packages|Packages]] |
 
+## Research
+
+Studied videos, our analytics, reusable systems and past games live in `research/`. For game ideas, niche, marketing, monetization or reusing a system, read [[research/README|Research Index]] and load one entry. New research goes there, not here.
+
 ## Context budget
 
 - At most three notes before you start work: Main, one category router and one quick note.
