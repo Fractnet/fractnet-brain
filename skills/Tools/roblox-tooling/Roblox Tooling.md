@@ -6,7 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Tooling
 
 > Reference: [[skills/Tools/roblox-tooling/Roblox Tooling Reference|Full reference]]
-> More: [[skills/Tools/roblox-tooling/Roblox Tooling - Audit and Checks Reference|Audit and Checks]] · [[skills/Tools/roblox-tooling/Roblox Tooling - Pipelines Reference|Pipelines]] · [[skills/Tools/roblox-tooling/Roblox Tooling - Quality Rubrics Reference|Quality Rubrics]] · [[skills/Tools/roblox-tooling/Roblox Tooling - Resource Links Reference|Resource Links]] · [[skills/Tools/roblox-tooling/Roblox Tooling - fwjelaa Reference|fwjelaa]]
+> More: [[skills/Tools/roblox-tooling/Roblox Tooling - Audit and Checks Reference|Audit and Checks]] · [[skills/Tools/roblox-tooling/Roblox Tooling - Pipelines Reference|Pipelines]] · [[skills/Tools/roblox-tooling/Roblox Tooling - Quality Rubrics Reference|Quality Rubrics]] · [[skills/Tools/roblox-tooling/Roblox Tooling - Resource Links Reference|Resource Links]] · [[skills/Tools/roblox-tooling/Roblox Tooling - Extended Reference|Extended]]
 ## Quick Reference
 
 - Rojo when files own the truth; Wally for manifests+lockfile (explicit realm). Pin tools via the project's manager; new projects lead with Rokit (Aftman archived, reads `aftman.toml`).

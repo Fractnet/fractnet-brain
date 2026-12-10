@@ -6,7 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Input
 
 > Reference: [[skills/Gameplay/roblox-input/Roblox Input Reference|Full reference]]
-> More: [[skills/Gameplay/roblox-input/Roblox Input - fwjelaa Reference|fwjelaa]]
+> More: [[skills/Gameplay/roblox-input/Roblox Input - Extended Reference|Extended]]
 ## Quick Reference
 
 - **Events:** `InputBegan/Changed/Ended` give `(input, gameProcessedEvent)`; filter it for gameplay. Wheel fires only `InputChanged`.

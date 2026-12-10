@@ -6,7 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Growth Design
 
 > Reference: [[skills/Design/roblox-growth-design/Roblox Growth Design Reference|Reference index]]
-> More: [[skills/Design/roblox-growth-design/Roblox Growth Design - LiveOps fwjelaa Reference|LiveOps fwjelaa]] · [[skills/Design/roblox-growth-design/Roblox Growth Design - Marketing fwjelaa Reference|Marketing fwjelaa]] · [[skills/Design/roblox-growth-design/Roblox Growth Design - Trend Games Reference|Trend Games]]
+> More: [[skills/Design/roblox-growth-design/Roblox Growth Design - LiveOps Reference|LiveOps]] · [[skills/Design/roblox-growth-design/Roblox Growth Design - Marketing Reference|Marketing]] · [[skills/Design/roblox-growth-design/Roblox Growth Design - Trend Games Reference|Trend Games]]
 ## Quick Reference
 
 ### Evidence-first workflow

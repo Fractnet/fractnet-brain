@@ -6,7 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Monetization
 
 > Reference: [[skills/Design/roblox-monetization/Roblox Monetization Reference|Full reference]]
-> More: [[skills/Design/roblox-monetization/Roblox Monetization - Economy fwjelaa Reference|Economy fwjelaa]] · [[skills/Design/roblox-monetization/Roblox Monetization - fwjelaa Reference|fwjelaa]]
+> More: [[skills/Design/roblox-monetization/Roblox Monetization - Economy Reference|Economy]] · [[skills/Design/roblox-monetization/Roblox Monetization - Extended Reference|Extended]]
 ## Quick Reference
 
 - Prompt purchases from the client, but grant value only from server-owned code.

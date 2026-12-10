@@ -6,7 +6,7 @@ last_reviewed: 2026-12-10
 # Roblox Debugging
 
 > Reference: [[skills/Core/roblox-debugging/Roblox Debugging - Symptoms Reference|Symptoms (grep by what you see)]]
-> More: [[skills/Core/roblox-debugging/Roblox Debugging - Testing and QA Reference|Testing and QA]] · [[skills/Core/roblox-debugging/Roblox Debugging - fwjelaa Reference|fwjelaa]]
+> More: [[skills/Core/roblox-debugging/Roblox Debugging - Testing and QA Reference|Testing and QA]] · [[skills/Core/roblox-debugging/Roblox Debugging - Extended Reference|Extended]]
 ## Quick Reference
 
 **Start from the symptom.** Grep the symptoms reference for the words you would use ("black screen", "twice", "T-pose", "rollback", "nothing happens"). Each line gives likely cause and fix.
@@ -29,4 +29,4 @@ last_reviewed: 2026-12-10
 
 **Testing and QA** (see the Testing and QA reference): test every feature in Run, Test (both sides) and Server & Clients; Network Simulator at 3G for latency work; force stream-out to catch nil bugs; fixture saves for migrations; a controllable clock for time-based features.
 
-See the fwjelaa reference for per-topic deep dives and the debugging procedure.
+See the Extended reference for per-topic deep dives and the debugging procedure.

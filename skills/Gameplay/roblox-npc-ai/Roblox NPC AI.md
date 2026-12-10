@@ -6,7 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox NPC AI
 
 > Reference: [[skills/Gameplay/roblox-npc-ai/Roblox NPC AI Reference|Full reference]]
-> More: [[skills/Gameplay/roblox-npc-ai/Roblox NPC AI - fwjelaa Reference|fwjelaa]]
+> More: [[skills/Gameplay/roblox-npc-ai/Roblox NPC AI - Extended Reference|Extended]]
 ## Quick Reference
 
 ### PathfindingService

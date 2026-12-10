@@ -6,7 +6,7 @@ last_reviewed: 2026-12-10
 # Roblox Modeling
 
 > Reference: [[skills/Gameplay/roblox-modeling/Roblox Modeling - Blender Export Reference|Blender export, budgets and QA]]
-> More: [[skills/Gameplay/roblox-modeling/Roblox Modeling - fwjelaa Reference|fwjelaa]]
+> More: [[skills/Gameplay/roblox-modeling/Roblox Modeling - Extended Reference|Extended]]
 ## Quick Reference
 
 Blender and other DCC work for Roblox: props, weapons, buildings, creatures, voxel and untextured stylised styles, UGC, materials.

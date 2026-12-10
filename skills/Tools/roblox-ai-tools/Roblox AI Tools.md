@@ -5,7 +5,7 @@ last_reviewed: 2026-12-10
 
 # Roblox AI Tools
 
-> Reference: [[skills/Tools/roblox-ai-tools/Roblox AI Tools - fwjelaa Reference|Full reference]]
+> Reference: [[skills/Tools/roblox-ai-tools/Roblox AI Tools - Extended Reference|Full reference]]
 ## Quick Reference
 
 Using AI agents and generators for Roblox work: code assistants, Studio Assistant, MCP agents, 3D/texture/audio/image generation, in-game LLM NPCs, and the policies around AI content.

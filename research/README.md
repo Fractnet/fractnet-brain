@@ -7,22 +7,23 @@ tags:
 
 # Research
 
-Studied sources and our own findings. Evidence and opinion, not rules: repo files and `skills/` win. Load one entry at a time, only when the task is ideas, design, marketing, monetization or reuse.
+What we studied from outside: videos and reference images. Evidence and opinion, not rules: repo files, `skills/` and our own `studio/` findings win. Load one entry at a time, only when the task is ideas, design, style, marketing or monetization.
 
 ## Layout
 
 | Path | Holds |
 | --- | --- |
 | `videos/<slug>.md` | One file per studied video: dense notes + "Apply to Fractnet" |
-| `misc/analytics/` | Our analytics findings (CTR, conversion, retention, revenue) |
-| `misc/systems/` | Systems we built that can be copied into new games |
-| `misc/games/` | Our games: concept, what worked, analytics to copy |
+| `references/<slug>.md` | Reference images (UI, builds, models) with notes; template in [[research/references/README|References]] |
+
+Our own games, systems, analytics and approved patterns live in [[studio/README|Studio]], not here.
 
 Naming: lowercase kebab-case slug of the topic, no dates or channel names in the filename (they go in the header).
 
 ## Entries
 
 - [[research/videos/100-ccu-ai-game-2m-robux|100-ccu-ai-game-2m-robux]]: Tap. Niche + older audience + must-buy passes beat CCU; AI workflow, thumbnail volume, game video.
+- [[research/videos/claude-obsidian-vault-basics|claude-obsidian-vault-basics]]: slinkygood. Beginner vault-as-memory intro; keep the approve-then-log loop, skip vault Scripts folders. Rated 4/10.
 
 ## Video template
 

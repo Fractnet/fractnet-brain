@@ -6,7 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Security
 
 > Reference: [[skills/Core/roblox-security/Roblox Security Reference|Full reference]]
-> More: [[skills/Core/roblox-security/Roblox Security - fwjelaa Reference|fwjelaa]]
+> More: [[skills/Core/roblox-security/Roblox Security - Extended Reference|Extended]]
 ## When to Load
 
 Load for authority, remote abuse, economy, saves, bans, or sandboxing audits. Remote validation/rate limits: [[skills/Core/roblox-networking/Roblox Networking|roblox-networking]].

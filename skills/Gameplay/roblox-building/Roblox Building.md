@@ -6,7 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Building
 
 > Reference: [[skills/Gameplay/roblox-building/Roblox Building Reference|Full reference]]
-> More: [[skills/Gameplay/roblox-building/Roblox Building - World Budgets Reference|World Budgets]] · [[skills/Gameplay/roblox-building/Roblox Building - fwjelaa Reference|fwjelaa]]
+> More: [[skills/Gameplay/roblox-building/Roblox Building - World Budgets Reference|World Budgets]] · [[skills/Gameplay/roblox-building/Roblox Building - Extended Reference|Extended]]
 ## Quick Reference
 
 ### MCP Build Mode

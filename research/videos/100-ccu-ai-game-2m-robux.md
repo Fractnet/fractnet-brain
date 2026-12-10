@@ -70,7 +70,7 @@ tags:
 - Taking the AI's first idea or first thumbnails.
 
 ## Apply to Fractnet (our application, not the video's claims)
-- This `research/` folder is the vault-memory pattern he describes. After each game, log it in `misc/games/`, reusable systems in `misc/systems/`, ad/CTR/click-to-play numbers in `misc/analytics/`.
+- This brain (`research/` + `studio/`) is the vault-memory pattern he describes. After each game, log it in `studio/games/`, reusable systems in `studio/systems/`, ad/CTR/click-to-play numbers in `studio/analytics/`.
 - Before a first game: shortlist niches with Claude from `research/videos/`, search each concept on Roblox to count copies, prefer a fading hit we can do 10x better with one unique system. 2D incrementals are a cheap first target.
 - Decide audience and launch budget up front: either the 50k Robux fee, or ads with a 16+ concept. Check the current gate and fee on Roblox before planning around his numbers.
 - Add to the publish checklist: game page video required before ads; 100+ thumbnail drafts → best ~10 → ad test; record CTR and click-to-play per thumbnail.

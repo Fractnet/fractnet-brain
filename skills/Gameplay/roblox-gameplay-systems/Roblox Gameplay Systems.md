@@ -5,7 +5,7 @@ last_reviewed: 2026-12-10
 
 # Roblox Gameplay Systems
 
-> Reference: [[skills/Gameplay/roblox-gameplay-systems/Roblox Gameplay Systems - fwjelaa Reference|Systems (combat, damage, quests, progression, tools)]]
+> Reference: [[skills/Gameplay/roblox-gameplay-systems/Roblox Gameplay Systems - Extended Reference|Systems (combat, damage, quests, progression, tools)]]
 > More: [[skills/Gameplay/roblox-gameplay-systems/Roblox Gameplay Systems - Genres and 2D Reference|Genres and 2D]] · [[skills/Gameplay/roblox-gameplay-systems/Roblox Gameplay Systems - Worked Builds Reference|Worked Builds]]
 ## Quick Reference
 

@@ -6,7 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox GUI
 
 > Reference: [[skills/Gameplay/roblox-gui/Roblox GUI Reference|Full reference]]
-> More: [[skills/Gameplay/roblox-gui/Roblox GUI - Accessibility Reference|Accessibility]] · [[skills/Gameplay/roblox-gui/Roblox GUI - fwjelaa Reference|fwjelaa]]
+> More: [[skills/Gameplay/roblox-gui/Roblox GUI - Accessibility Reference|Accessibility]] · [[skills/Gameplay/roblox-gui/Roblox GUI - Extended Reference|Extended]]
 ## Quick Reference
 
 - Mobile first: design on the smallest landscape phone with touch controls, then grow ([[Roblox GUI Reference]] §11).

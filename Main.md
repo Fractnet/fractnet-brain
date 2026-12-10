@@ -30,9 +30,12 @@ Studio conventions, types and project standards live in each repo's `AGENTS.md` 
 | Studio access, Rojo, package managers, linting, audits, CI, Open Cloud, publishing, AI tools | [[skills/Tools/Tools Skills|Tools Skills]] |
 | Frameworks, third-party libraries, package APIs, migrations | [[skills/Packages/Packages|Packages]] |
 
-## Research
+## Studio and research
 
-Studied videos, our analytics, reusable systems and past games live in `research/`. For game ideas, niche, marketing, monetization or reusing a system, read [[research/README|Research Index]] and load one entry. New research goes there, not here.
+- [[studio/README|Studio]]: our own approved patterns, reusable systems, past games and analytics. Check it first when repeating a look, reusing a system or judging an idea.
+- [[research/README|Research]]: studied videos and reference images from outside. For game ideas, niche, style, marketing or monetization.
+
+Load the index, then one entry. New findings go in these folders, not in `skills/`.
 
 ## Context budget
 
@@ -44,4 +47,4 @@ Studied videos, our analytics, reusable systems and past games live in `research
 - If no route matches, choose the closest category and begin with one quick note.
 - Debugging by symptom: grep [[skills/Core/roblox-debugging/Roblox Debugging - Symptoms Reference|Symptoms]] directly.
 
-Adapted from [TabooHarmony/roblox-brain](https://github.com/TabooHarmony/roblox-brain) (MIT). Files named `... - fwjelaa Reference` and others marked `source: fwjelaa vault` are condensed from the fwjelaa vault (CC BY 4.0). See `LICENSE`.
+Adapted from [TabooHarmony/roblox-brain](https://github.com/TabooHarmony/roblox-brain) (MIT). Notes whose front matter says `source: fwjelaa vault` are condensed from the fwjelaa vault (CC BY 4.0). See `LICENSE`.

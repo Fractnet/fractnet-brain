@@ -6,7 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Studio MCP
 
 > Reference: [[skills/Tools/roblox-studio-mcp/Roblox Studio MCP Reference|Full reference]]
-> More: [[skills/Tools/roblox-studio-mcp/Roblox Studio MCP - Build Pipelines Reference|Build Pipelines]] · [[skills/Tools/roblox-studio-mcp/Roblox Studio MCP - fwjelaa Reference|fwjelaa]]
+> More: [[skills/Tools/roblox-studio-mcp/Roblox Studio MCP - Build Pipelines Reference|Build Pipelines]] · [[skills/Tools/roblox-studio-mcp/Roblox Studio MCP - Extended Reference|Extended]]
 ## Quick Reference
 
 **Route by capability first.** Two bridges: **official** (built into Studio, closed-source) and **[chrrxs's](https://github.com/Chrrxs/robloxstudio-mcp)** (MIT). Route on `tools/list` (`get_connected_instances`/`eval_*`/`multiplayer_*` → chrrxs; `list_roblox_studios` + per-call `studio_id` → official) BEFORE bootstrap.

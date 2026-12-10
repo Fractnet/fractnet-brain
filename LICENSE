@@ -24,8 +24,8 @@ SOFTWARE.
 
 Third-party content: fwjelaa vault
 
-Files whose front matter says `source: fwjelaa vault` (mostly named
-`... - fwjelaa Reference.md`) are condensed and adapted from the "fwjelaa vault"
+Files whose front matter says `source: fwjelaa vault` (mostly the
+`... Reference.md` notes in skills/) are condensed and adapted from the "fwjelaa vault"
 0.1.0 by fwjelaa, licensed under Creative Commons Attribution 4.0 International
 (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 Changes: notes condensed to their rules and fixes, reorganised into this vault's

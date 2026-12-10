@@ -5,7 +5,7 @@ last_reviewed: 2026-12-10
 
 # Roblox Production
 
-> Reference: [[skills/Design/roblox-production/Roblox Production - fwjelaa Reference|Full reference]]
+> Reference: [[skills/Design/roblox-production/Roblox Production - Extended Reference|Full reference]]
 ## Quick Reference
 
 Planning, scoping, release, incidents, disaster recovery, team workflow, community and moderation, business and legal basics.

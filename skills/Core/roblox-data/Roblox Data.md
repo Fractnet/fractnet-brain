@@ -6,7 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Data
 
 > Reference: [[skills/Core/roblox-data/Roblox Data Reference|Full reference]]
-> More: [[skills/Core/roblox-data/Roblox Data - fwjelaa Reference|fwjelaa]]
+> More: [[skills/Core/roblox-data/Roblox Data - Extended Reference|Extended]]
 ## When to Load
 
 Load for player saves, migrations, retries, shutdowns, or session ownership. Leaderboards/messaging/world data: [[skills/Core/roblox-server-data/Roblox Server Data|roblox-server-data]]; Open Cloud: [[skills/Tools/roblox-cloud/Roblox Cloud|roblox-cloud]].

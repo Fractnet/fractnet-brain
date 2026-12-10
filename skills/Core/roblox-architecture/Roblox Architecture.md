@@ -6,7 +6,7 @@ last_reviewed: 2026-10-14
 # Roblox Architecture
 
 > Reference: [[skills/Core/roblox-architecture/Roblox Architecture Reference|Full reference]]
-> More: [[skills/Core/roblox-architecture/Roblox Architecture - fwjelaa Reference|fwjelaa]]
+> More: [[skills/Core/roblox-architecture/Roblox Architecture - Extended Reference|Extended]]
 ## Quick Reference
 
 Reuse proven project modules before rebuilding; inspect contracts and failure/cleanup paths. Integration workflow: [[Roblox Architecture Reference]].
