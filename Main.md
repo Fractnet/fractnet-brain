@@ -37,6 +37,10 @@ Studio conventions, types and project standards live in each repo's `AGENTS.md` 
 
 Load the index, then one entry. New findings go in these folders, not in `skills/`.
 
+## Agent skills
+
+Repeatable studio workflows (research a source, judge a game concept, launch gate, security review and more) live in `.agents/skills/`, shared by every agent. Index and how to call them: `.agents/README.md`. Those are procedures; the notes in `skills/` are knowledge.
+
 ## Context budget
 
 - At most three notes before you start work: Main, one category router and one quick note.
