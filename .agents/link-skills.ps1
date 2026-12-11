@@ -1,24 +1,26 @@
-# Links the brain's skills so Claude Code (.claude/skills), Codex and Antigravity (.agents/skills) all find them.
-# Brain repo:  ./.agents/link-skills.ps1         -> .claude/skills
-# Game repo:   ./.brain/.agents/link-skills.ps1  -> .agents/skills and .claude/skills (update-brain.ps1 runs this)
-# Run from the repo root. The links are local junctions and are gitignored; re-run after cloning or moving a repo.
+# One-time setup per PC: links this brain's skills at user level, so every Claude Code, Codex and Antigravity
+# session finds them, whatever folder it starts in. Run it from the brain clone: ./.agents/link-skills.ps1
+# Links are local junctions; `git pull` in the brain updates the skills everywhere. Delete a link to undo it.
 $ErrorActionPreference = 'Stop'
 
 $skills = Join-Path $PSScriptRoot 'skills'
-$repo = (Get-Location).Path
-$brainRoot = (Resolve-Path (Split-Path $PSScriptRoot -Parent)).Path
+if ((Split-Path (Split-Path $PSScriptRoot -Parent) -Leaf) -eq '.brain') {
+    throw "Run this from the brain clone, not a game's .brain submodule."
+}
 
-if ($brainRoot -eq $repo) { $links = @('.claude\skills') }
-else { $links = @('.agents\skills', '.claude\skills') }
+$links = @(
+    (Join-Path $HOME '.claude\skills'),         # Claude Code
+    (Join-Path $HOME '.agents\skills'),         # Codex
+    (Join-Path $HOME '.gemini\config\skills')   # Antigravity
+)
 
-foreach ($link in $links) {
-    $path = Join-Path $repo $link
+foreach ($path in $links) {
     $item = Get-Item $path -Force -ErrorAction SilentlyContinue
     if ($item) {
-        if (-not $item.LinkType) { throw "$link is a real folder. Move its skills into the brain's .agents/skills, then delete it." }
+        if (-not $item.LinkType) { throw "$path is a real folder. Move its skills into the brain's .agents/skills, then delete it." }
         $item.Delete() # removes the link only, never the target
     }
     New-Item -ItemType Directory -Force (Split-Path $path) | Out-Null
     New-Item -ItemType Junction -Path $path -Target $skills | Out-Null
-    Write-Output "Linked $link"
+    Write-Output "Linked $path"
 }

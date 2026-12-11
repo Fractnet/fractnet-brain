@@ -4,8 +4,7 @@ One copy of every studio skill, shared by Claude Code, Codex and Antigravity. Ea
 
 ## Setup
 
-- Brain repo: run `./.agents/link-skills.ps1` once after cloning (Claude Code reads `.claude/skills`; Codex and Antigravity read `.agents/skills` directly).
-- Game repo: `./scripts/update-brain.ps1` links `.agents/skills` and `.claude/skills` to `.brain/.agents/skills`. Updating the brain updates every game's skills.
+Once per PC, from the brain clone: `./.agents/link-skills.ps1`. It links `~/.claude/skills` (Claude Code), `~/.agents/skills` (Codex) and `~/.gemini/config/skills` (Antigravity) to this folder, so every session finds the skills wherever it starts. `git pull` in the brain updates them everywhere.
 
 ## Calling a skill
 
@@ -32,6 +31,6 @@ Agents pick a skill by itself when the request matches its description. To force
 | `ui-review` | Build or check any UI on phone, tablet, PC and console | game |
 | `quality-score` | Score an output 0-10 before it becomes a pattern | either |
 
-Editing a skill: change it here in the brain, push, then run `update-brain.ps1` in each game. Keep each SKILL.md under about 3 KB; detail belongs in brain notes.
+Editing a skill: change it here in the brain and push; other PCs get it with `git pull` in their brain clone. Keep each SKILL.md under about 3 KB; detail belongs in brain notes.
 
 Some procedures are adapted from the fwjelaa vault (CC BY 4.0); see `LICENSE`.
