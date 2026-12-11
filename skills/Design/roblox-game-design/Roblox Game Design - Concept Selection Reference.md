@@ -11,7 +11,7 @@ How to pick which game to build, get an unbiased second opinion, and hold genera
 
 Run as separate agents so no seat sees another's answer. The decider forces a decision, not consensus.
 
-1. **Candidates.** If none given, generate 5: theme, core verb, why it is unoccupied, the clip moment in one sentence.
+1. **Candidates.** If none given, generate 5: theme, core verb, why it is unoccupied, the clip moment in one sentence, and the point: the goal a player can state after one minute ("why play this?"). A loop with no stated goal is killed here.
 2. **Independent scoring** (parallel): market timing, revenue, retention, scope. Each scores 0-10 per candidate with a fact or calculation, names the strongest objection to the leader, and one thing that would change its score. Send back any seat that scores everything 7-8.
 3. **Red team** attacks the top two only: most likely (not scariest) failure mode, its base rate, the game 30 days after failing. Verdict FATAL / SURVIVABLE WITH CHANGES / NO FATAL FLAW.
 4. **Rebuttal**: market and scope seats either concede (lower score) or rebut with a checkable counter-fact. "Fair, but..." is neither.
@@ -29,6 +29,7 @@ Run as separate agents so no seat sees another's answer. The decider forces a de
 
 **Retention** (RFY algorithm, from 2026-06-15: 28-day window, buckets D1, D2-7, D8-28; only organic RFY joiners count)
 - Hook must land in the first 90 s; first-play bounce is a ranking input.
+- Variation between sessions, not session length, brings players back: a monotonous loop (one solo dev's 15K CCU grass-cutting game) peaks and dies fast.
 - Day 8-28 is where games die: demand a named return mechanism (rebirth ladder, index completion, limited-time rarity, daily luck reset).
 - Co-play days are weighted: require at least one reason to play with others.
 - Honest thumbnails: click-and-bounce is net negative.
@@ -47,7 +48,7 @@ Run as separate agents so no seat sees another's answer. The decider forces a de
 - Asset math: more than ~30 custom models fails on scope; recolours, scale and particle-tint variants multiply a small base set.
 - Reusability: score up concepts where the next attempt means editing config, not rewriting services.
 
-**Red team attack lines**: moat, timing (cresting trend?), cold start (where do the first 500 retained players come from, specifically?), treadmill (week four, index complete), differentiation (remove the theme: is it any different?), legal (IP, gambling-adjacent money, odds gaps are binary failures), exploits (where does the first duper get in?). Base rate: most games never reach 30,000 earned Robux; most clones die under 1,000 visits.
+**Red team attack lines**: moat, timing (cresting trend?), cold start (where do the first 500 retained players come from, specifically?), treadmill (week four, index complete), differentiation (remove the theme: is it any different?), legal (IP, gambling-adjacent money, odds gaps are binary failures), platform risk (genres swept by moderation waves, such as the late-2026 ragdoll takedowns: keep a policy-safe variant), exploits (where does the first duper get in?). Base rate: most games never reach 30,000 earned Robux; most clones die under 1,000 visits.
 
 ## Council (unbiased second opinion)
 

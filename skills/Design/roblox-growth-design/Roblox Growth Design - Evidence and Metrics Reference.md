@@ -32,6 +32,17 @@ Use the strongest available evidence:
 
 The lower levels generate hypotheses. They do not prove causation.
 
+### Launch-week fix sprint
+
+The first days after release are when stats move most; release is not "done".
+
+- Within the first days, watch 2 hours of stranger or friend playtests (silent, no coaching) and play the top 3 competitors for an hour. Log every hesitation, missed UI element, soft-lock feeling and quit point as one change each.
+- Ship the whole batch at once, then read the funnel and early stats again before the next ad push. One solo case: a ~4 min session launch, a 40-change list from ~2 hours of feedback, 10K CCU five days later (single anecdote, not a benchmark).
+- Ignore verdicts such as "this has potential" or "this will blow up", even from successful devs: a game praised by a hit-game creator still flopped at 4 min playtime. Record behaviour, and act on a criticism once it repeats across testers.
+- Judge short sessions together with sessions per user per day: a 5 min session played 5 times a day is ~25 min of daily playtime.
+
+Source: [[research/videos/solo-ai-dev-two-10k-ccu-lessons|solo-ai-dev-two-10k-ccu-lessons]].
+
 ### Experiment brief
 
 Before changing the game, write:
