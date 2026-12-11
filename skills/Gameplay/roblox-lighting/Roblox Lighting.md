@@ -1,6 +1,6 @@
 ---
 name: roblox-lighting
-last_reviewed: 2026-07-26
+last_reviewed: 2026-12-11
 ---
 
 # Roblox Lighting
@@ -62,6 +62,21 @@ end)
 **Perf:** Limit shadow-casting lights to 4-6 visible. Use `Shadows=false` on most. Neon material = cheap glow.
 
 **MCP:** Inspect, change minimally, capture, check performance.
+
+### Volumetric Light (faked)
+Roblox has no real volumetrics. Fake them with stacks of near-transparent layers. Cost grows with layer count, so use the fewest layers that still read. A stack fades when seen edge-on, and crossing a second stack fixes that at double the cost.
+
+| Method | Setup | Use | Cost |
+|--------|-------|-----|------|
+| `Atmosphere` | Density, Haze | Distance fog | Cheapest |
+| Particle volume | ParticleEmitter, LightInfluence 1, transparency 1 → ~0.85 → 1, Speed < 10 | Ambient haze, drifting fog, headlight glow | ~1 draw call |
+| Part stack | Evenly spaced parts, Transparency ≥ 0.9, fitted to where the light ends | One hero light shaft (window) | Draw calls per part |
+| Beam stack | Flat Beams (no FaceCamera), LightInfluence 1, ~1 stud apart, Transparency ~0.996 | Showcase scenes with tree shadows | Worst |
+
+- Part stacks catch shadows and PointLight colour, but mesh stacks don't. Particles fill in slowly and look dark inside, so don't use them for quick indoor effects.
+- Keep a light's Range inside the volume, or its edges show. Shafts must still look fine on low graphics settings, where there are no shadows.
+- Measure draw calls and triangles in the MicroProfiler before keeping any stack.
+- Source and the camera-attached beam fog rig: [[research/videos/volumetric-lighting-methods|Volumetric lighting methods]]
 
 ### Common Pitfalls
 - Brightness >3 washes out. Density >0.5 = soup. Max 2-3 post effects.
