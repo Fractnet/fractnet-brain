@@ -4,7 +4,7 @@ tags: [research/video]
 ---
 # VS Code + Rojo + Wally + Git starter setup
 - Source: Leif, https://www.youtube.com/watch?v=IJDg6tRJmHo
-- Date: 2025-05-19 · Length: 16:05 · Studied: 2026-12-10
+- Date: 2025-05-19 · Length: 16:05 · Studied: 2026-12-10 · Re-checked: 2026-12-11 (nothing missed; he claims his workflow shipped games with 150M+ plays)
 - TL;DR: The classic pro stack (Rokit, Rojo, Wally, Selene, StyLua, Git/GitHub) set up step by step, with Wally realms and the package-types fix. Rated 5/10: solid but basic; its one gap-filler is a Wally walkthrough.
 
 ## Setup order

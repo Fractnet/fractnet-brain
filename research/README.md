@@ -96,6 +96,10 @@ Naming: lowercase kebab-case slug of the topic, no dates or channel names in the
 - [[research/videos/algorithm-docs-walkthrough|algorithm-docs-walkthrough]]: rasdev. Discovery docs in 8 steps; "proven reason + our twist" idea test; unverified +40% PTR with 16:9 sponsored thumbnails. 4/10.
 - [[research/videos/monetization-cheap-repeat-products|monetization-cheap-repeat-products]]: Zyonic. Cheap frequent products (revives) top earner; cool ability passes beat 2x; prompt at need; replace weak products. 5/10.
 - [[research/videos/ai-roblox-workflow-28-tips|ai-roblox-workflow-28-tips]]: Dumble. Beginner AI workflow list: ask-5-questions, self-test passes, preset permissions overnight; ForgeGUI-sponsored, mostly covered. 4/10.
+- [[research/videos/volumetric-lighting-methods|volumetric-lighting-methods]]: Ice Guy. Fake volumetrics by layering: part stacks catch shadows, particles cheapest (1 draw call), beams best but 1 draw call each; camera beam rig. 7/10.
+- [[research/videos/lighting-preset-retro-variation|lighting-preset-retro-variation]]: Develuper. Standard lighting pass; Highlight retro outline (cap), scripted random textures and tints; RingWorld extras. 4/10.
+- [[research/videos/react-luau-ui-workflow|react-luau-ui-workflow]]: Leif. React Luau basics; UI Labs stories, useBinding for animation, game state in an external store (Charm). 6/10.
+- [[research/videos/service-project-structure|service-project-structure]]: Leif. Singleton client/server services, code-made remotes, UI initializer, core packages (Signal, Charm, Sift, Janitor). 5/10.
 
 ## Video template
 
