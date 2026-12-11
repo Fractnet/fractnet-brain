@@ -93,6 +93,8 @@ Naming: lowercase kebab-case slug of the topic, no dates or channel names in the
 - [[research/sources/evergreen-vs-breakout-liveops-comparison|evergreen-vs-breakout-liveops-comparison]]: Report via Fract. Breakout-fast first 5 s plus an evergreen day-7 meta planned pre-launch; weekly patches for 60 days; figures unverified. 6/10.
 - [[research/videos/solo-ai-dev-two-10k-ccu-lessons|solo-ai-dev-two-10k-ccu-lessons]]: Tap (Flow interview). Two-sentence concept, core loop first, 40-change post-launch sprint from playtests + competitors; mostly confirms. 5/10.
 - [[research/videos/singing-brainrot-7-day-hit|singing-brainrot-7-day-hit]]: Jay. 7-day trend MVP, novel conveyor + hatch timers + song-building collection; ~$15/day ads to 176K CCU; self-reported, a year old. 5/10.
+- [[research/videos/algorithm-docs-walkthrough|algorithm-docs-walkthrough]]: rasdev. Discovery docs in 8 steps; "proven reason + our twist" idea test; unverified +40% PTR with 16:9 sponsored thumbnails. 4/10.
+- [[research/videos/monetization-cheap-repeat-products|monetization-cheap-repeat-products]]: Zyonic. Cheap frequent products (revives) top earner; cool ability passes beat 2x; prompt at need; replace weak products. 5/10.
 
 ## Video template
 

@@ -30,6 +30,11 @@ tags: [research/video]
 - New: concrete impression step sizes per tier; "default thumbnail = zero Home impressions"; bounce <10% target for both buckets; a dated 0→21K ramp.
 - Check vs [[research/sources/roblox-benchmark-percentiles-2025|benchmark percentiles]]: "minimum" 12-13% D1 is ≈P75-P90 for 7-18 min games; 15-20% is P90+. His bar is top-quartile, not typical.
 
+## Added on re-check (2026-12-11)
+- Roblox doesn't count misclicks: only real (qualified) sessions count.
+- Where to read it: Creator Hub > Analytics > Acquisition > Home recommendations.
+- Updates matter: a game with nothing new gives players no reason to return; check stats daily.
+
 ## Mistakes to avoid
 - Treating Home placement as permanent.
 - Long intros or cutscenes before control.
