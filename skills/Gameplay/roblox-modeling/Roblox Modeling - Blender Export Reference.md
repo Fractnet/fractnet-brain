@@ -1,6 +1,6 @@
 ---
 title: Roblox Modeling - Blender Export Reference
-source: fwjelaa vault 0.1.0 plugin, skills/the blender-modeling procedure (SKILL.md, references/quality-research.md) by fwjelaa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); compiled 2026-10-28, Blender 5.2; condensed
+source: fwjelaa; compiled 2026-10-28, Blender 5.2; condensed
 ---
 
 # Roblox Modeling - Blender Export Reference

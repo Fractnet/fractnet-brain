@@ -32,5 +32,3 @@ Agents pick a skill by itself when the request matches its description. To force
 | `quality-score` | Score an output 0-10 before it becomes a pattern | either |
 
 Editing a skill: change it here in the brain and push; other PCs get it with `git pull` in their brain clone. Keep each SKILL.md under about 3 KB; detail belongs in brain notes.
-
-Some procedures are adapted from the fwjelaa vault (CC BY 4.0); see `LICENSE`.

@@ -1,11 +1,11 @@
 ---
 title: Roblox Publish Checklist - Platform Rules Reference
-source: fwjelaa vault 0.1.0 by fwjelaa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); facts dated 2026-10; condensed
+source: fwjelaa; facts dated 2026-10; condensed
 ---
 
 # Roblox Publish Checklist - Platform Rules Reference
 
-Condensed from the fwjelaa vault. One heading per source note; search a heading and read that section only. `A -> B` means problem -> fix. Repo files and the matching quick note win over this.
+One heading per source note; search a heading and read that section only. `A -> B` means problem -> fix. Repo files and the matching quick note win over this.
 
 ## API Renames and Deprecations 2025-2026
 - Avoid: `Chat` service or `LegacyChatService` fork -> `TextChatService` (legacy retired April 30, 2025; auto-migrated from May…

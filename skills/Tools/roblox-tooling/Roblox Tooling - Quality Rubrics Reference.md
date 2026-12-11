@@ -1,6 +1,6 @@
 ---
 title: Roblox Tooling - Quality Rubrics Reference
-source: fwjelaa vault 0.1.0 plugin, skills/quality-score/rubrics by fwjelaa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+source: fwjelaa
 ---
 
 # Roblox Tooling - Quality Rubrics Reference
@@ -116,8 +116,6 @@ close-ups (studio + flat light), and tris against `lf.BUDGETS`.
 
 ## PBR material set (Roblox MaterialVariant / SurfaceAppearance)
 
-Stylised vs Realistic Material Pipelines) and `fwjelaa vault/14 3D Modeling/Texturing and PBR Baking.md` (value ranges).
-Generator and gate code: `tools/pack/gen_materials.py`, `tools/pack/packutil.py` (`material_gates`).
 Evidence: `meta.json` gate report, `preview.png` (tiled ground 3x3, sphere, cube under neutral sun + sky, plus a 2x2
 colour tile and the normal map), and the family sheet in `_sheets/`.
 
@@ -160,8 +158,6 @@ criterion is recorded in the ledger. M5 and the gates are measured, not judged.
 
 ## Skybox (Roblox `Sky`, six faces) + Lighting preset
 
-Lighting Mood and Time of Day) and `fwjelaa vault/06 World Building and Art/Water Sky and Atmosphere Art.md`.
-Generator and gate code: `tools/pack/gen_skies.py`, `tools/pack/packutil.py`.
 Evidence: the six `Sky*.png` faces, `preview.png` (two game-camera views at the horizon with a neutral test ground,
 plus the unfolded cube cross), `lighting.json`, and the family sheet in `_sheets/`.
 

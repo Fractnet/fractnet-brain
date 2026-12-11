@@ -1,11 +1,11 @@
 ---
 title: Roblox Growth Design - LiveOps Reference
-source: fwjelaa vault 0.1.0 by fwjelaa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); facts dated 2026-10; condensed
+source: fwjelaa; facts dated 2026-10; condensed
 ---
 
 # Roblox Growth Design - LiveOps Reference
 
-Condensed from the fwjelaa vault. One heading per source note; search a heading and read that section only. `A -> B` means problem -> fix. Repo files and the matching quick note win over this.
+One heading per source note; search a heading and read that section only. `A -> B` means problem -> fix. Repo files and the matching quick note win over this.
 
 ## Analytics and Funnels
 - Avoid: Logging from the client or testing in Studio and concluding "analytics is broken".

@@ -1,11 +1,11 @@
 ---
 title: Roblox Animation and VFX - Game Feel Reference
-source: fwjelaa vault 0.1.0 by fwjelaa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); facts dated 2026-10; condensed
+source: fwjelaa; facts dated 2026-10; condensed
 ---
 
 # Roblox Animation and VFX - Game Feel Reference
 
-Condensed from the fwjelaa vault. One heading per source note; search a heading and read that section only. `A -> B` means problem -> fix. Repo files and the matching quick note win over this.
+One heading per source note; search a heading and read that section only. `A -> B` means problem -> fix. Repo files and the matching quick note win over this.
 
 ## Feedback Timing - Sound Visual and Haptic Sync
 - Hits feel floaty with good assets: Sound files have 30 to 80 ms lead-ins -> Measure onset and peak; schedule early or trim

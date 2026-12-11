@@ -1,11 +1,11 @@
 ---
 title: Roblox Game Design - Teardowns Reference
-source: fwjelaa vault 0.1.0 by fwjelaa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); facts dated 2026-10; condensed
+source: fwjelaa; facts dated 2026-10; condensed
 ---
 
 # Roblox Game Design - Teardowns Reference
 
-Condensed from the fwjelaa vault. One heading per source note; search a heading and read that section only. `A -> B` means problem -> fix. Repo files and the matching quick note win over this.
+One heading per source note; search a heading and read that section only. `A -> B` means problem -> fix. Repo files and the matching quick note win over this.
 
 ## Case Study - 99 Nights in the Forest
 - Can your mascot be recognised at 50 pixels?

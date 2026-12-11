@@ -1,6 +1,6 @@
 ---
 title: Roblox Growth Design - Trend Games Reference
-source: fwjelaa vault 0.1.0 plugin, skills/the trend-game procedure/references/trend-games-research.md by fwjelaa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); research dated 2026-10; condensed
+source: fwjelaa; research dated 2026-10; condensed
 ---
 
 # Roblox Growth Design - Trend Games Reference

@@ -1,11 +1,11 @@
 ---
 title: Roblox Growth Design - Marketing Reference
-source: fwjelaa vault 0.1.0 by fwjelaa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); facts dated 2026-10; condensed
+source: fwjelaa; facts dated 2026-10; condensed
 ---
 
 # Roblox Growth Design - Marketing Reference
 
-Condensed from the fwjelaa vault. One heading per source note; search a heading and read that section only. `A -> B` means problem -> fix. Repo files and the matching quick note win over this.
+One heading per source note; search a heading and read that section only. `A -> B` means problem -> fix. Repo files and the matching quick note win over this.
 
 ## A-B Testing and Experiments on Roblox
 - Groups not the expected size (SRM warning): Enrolment depends on something the variant changes (for example, enrolling after a step that the variant makes easier) -> Enrol before the difference starts; restart the experiment

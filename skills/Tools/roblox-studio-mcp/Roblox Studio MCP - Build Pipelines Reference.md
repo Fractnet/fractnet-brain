@@ -1,6 +1,6 @@
 ---
 title: Roblox Studio MCP - Build Pipelines Reference
-source: fwjelaa vault 0.1.0 plugin, skills/make-map, make-anim, make-model (CLAUDE.md, qa.md) by fwjelaa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); measured in Studio 2026-10; condensed
+source: fwjelaa; measured in Studio 2026-10; condensed
 ---
 
 # Roblox Studio MCP - Build Pipelines Reference

@@ -50,5 +50,3 @@ Repeatable studio workflows (research a source, judge a game concept, launch gat
 - Search a reference by heading and read the smallest relevant section.
 - If no route matches, choose the closest category and begin with one quick note.
 - Debugging by symptom: grep [[skills/Core/roblox-debugging/Roblox Debugging - Symptoms Reference|Symptoms]] directly.
-
-Adapted from [TabooHarmony/roblox-brain](https://github.com/TabooHarmony/roblox-brain) (MIT). Notes whose front matter says `source: fwjelaa vault` are condensed from the fwjelaa vault (CC BY 4.0). See `LICENSE`.

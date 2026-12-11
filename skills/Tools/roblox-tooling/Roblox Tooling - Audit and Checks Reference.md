@@ -1,6 +1,6 @@
 ---
 title: Roblox Tooling - Audit and Checks Reference
-source: fwjelaa vault 0.1.0 plugin (commands/audit.md, hooks/README.md) by fwjelaa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); condensed
+source: fwjelaa; condensed
 ---
 
 # Roblox Tooling - Audit and Checks Reference

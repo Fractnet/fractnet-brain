@@ -1,6 +1,6 @@
 ---
 title: Roblox Game Design - Concept Selection Reference
-source: fwjelaa vault 0.1.0 plugin (commands/debate, agents/*, council-method, quality-score) by fwjelaa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); condensed and adapted
+source: fwjelaa; condensed and adapted
 ---
 
 # Roblox Game Design - Concept Selection Reference

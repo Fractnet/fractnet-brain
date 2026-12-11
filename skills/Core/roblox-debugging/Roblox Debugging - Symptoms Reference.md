@@ -1,6 +1,6 @@
 ---
 title: Roblox Debugging - Symptoms Reference
-source: fwjelaa vault 0.1.0 by fwjelaa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); facts dated 2026-10; condensed
+source: fwjelaa; facts dated 2026-10; condensed
 ---
 
 # Roblox Debugging - Symptoms Reference
