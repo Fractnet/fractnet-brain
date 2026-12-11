@@ -95,6 +95,7 @@ Naming: lowercase kebab-case slug of the topic, no dates or channel names in the
 - [[research/videos/singing-brainrot-7-day-hit|singing-brainrot-7-day-hit]]: Jay. 7-day trend MVP, novel conveyor + hatch timers + song-building collection; ~$15/day ads to 176K CCU; self-reported, a year old. 5/10.
 - [[research/videos/algorithm-docs-walkthrough|algorithm-docs-walkthrough]]: rasdev. Discovery docs in 8 steps; "proven reason + our twist" idea test; unverified +40% PTR with 16:9 sponsored thumbnails. 4/10.
 - [[research/videos/monetization-cheap-repeat-products|monetization-cheap-repeat-products]]: Zyonic. Cheap frequent products (revives) top earner; cool ability passes beat 2x; prompt at need; replace weak products. 5/10.
+- [[research/videos/ai-roblox-workflow-28-tips|ai-roblox-workflow-28-tips]]: Dumble. Beginner AI workflow list: ask-5-questions, self-test passes, preset permissions overnight; ForgeGUI-sponsored, mostly covered. 4/10.
 
 ## Video template
 
