@@ -100,6 +100,8 @@ Naming: lowercase kebab-case slug of the topic, no dates or channel names in the
 - [[research/videos/lighting-preset-retro-variation|lighting-preset-retro-variation]]: Develuper. Standard lighting pass; Highlight retro outline (cap), scripted random textures and tints; RingWorld extras. 4/10.
 - [[research/videos/react-luau-ui-workflow|react-luau-ui-workflow]]: Leif. React Luau basics; UI Labs stories, useBinding for animation, game state in an external store (Charm). 6/10.
 - [[research/videos/service-project-structure|service-project-structure]]: Leif. Singleton client/server services, code-made remotes, UI initializer, core packages (Signal, Charm, Sift, Janitor). 5/10.
+- [[research/videos/dataservice-profilestore-wrapper|dataservice-profilestore-wrapper]]: Leif. ProfileStore wrapper with auto replication and path signals; copy the Studio-only "view another user's data" debug switch; repo stale since Feb 2026. 5/10.
+- [[research/videos/luau-oop-private-fields|luau-oop-private-fields]]: KatanaBladeHD. OOP basics plus weak-keyed private-field table, private ≠ security, faked overloads; our composition rule still wins. 4/10.
 
 ## Video template
 
