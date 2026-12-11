@@ -92,6 +92,7 @@ Naming: lowercase kebab-case slug of the topic, no dates or channel names in the
 - [[research/sources/ads-manager-earnings-roas|ads-manager-earnings-roas]]: Roblox DevForum. Earnings objective + 30-day ROAS (ARPU ≥6 R$); +14% plays, +10% D7; costs disputed. 8/10.
 - [[research/sources/evergreen-vs-breakout-liveops-comparison|evergreen-vs-breakout-liveops-comparison]]: Report via Fract. Breakout-fast first 5 s plus an evergreen day-7 meta planned pre-launch; weekly patches for 60 days; figures unverified. 6/10.
 - [[research/videos/solo-ai-dev-two-10k-ccu-lessons|solo-ai-dev-two-10k-ccu-lessons]]: Tap (Flow interview). Two-sentence concept, core loop first, 40-change post-launch sprint from playtests + competitors; mostly confirms. 5/10.
+- [[research/videos/singing-brainrot-7-day-hit|singing-brainrot-7-day-hit]]: Jay. 7-day trend MVP, novel conveyor + hatch timers + song-building collection; ~$15/day ads to 176K CCU; self-reported, a year old. 5/10.
 
 ## Video template
 

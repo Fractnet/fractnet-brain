@@ -4,7 +4,7 @@ tags: [research/video]
 ---
 # Cinematic thumbnails: camera, colour, light, grade
 - Source: Ice Guy, https://www.youtube.com/watch?v=228C57p8Kis
-- Date: 2026-11-03 · Length: 12:53 · Studied: 2026-12-10
+- Date: 2026-11-03 · Length: 12:53 · Studied: 2026-12-10, re-checked 2026-12-11
 - TL;DR: Start from the emotion, block out, lock the camera before detailed posing, then colour scheme, three-point plus "cheat" lights, Blender Cycles settings and a Photopea grade; keep 2-4 focus points. Rated 5/10: good craft checklist, no CTR evidence.
 
 ## Plan and block out
@@ -32,6 +32,14 @@ tags: [research/video]
 - Already covered: thirds, focal subject, key/rim/fill, clutter warnings ([[skills/Design/roblox-growth-design/Roblox Growth Design - Marketing Reference|Marketing Reference]] composition and Studio/Blender sections).
 - New: camera-angle emotion mapping, focal-length ranges, render/compositor numbers, grade order.
 - Flag: Filmic is the older Blender view transform; recent Blender defaults to AgX. Check before copying.
+
+## Added on re-study (2026-12-11)
+- Props: if a viewer has to scan to find the centerpiece, the thumbnail "has effectively failed". Add props only if they amplify the focus.
+- Light colour: warm vs cold, or two colours in different parts of the scene to signal teams or good vs evil.
+- Studio camera: fine-tune Position and FieldOfView on Workspace.CurrentCamera; capture with a snipping tool or the View tab screenshot.
+- Roblox to Blender: export the model as OBJ; he poses on free Roblox starter rigs (linked in his description), appending the rig collection and swapping the clothing texture in the Shading tab. Import marketplace assets as GLB or FBX.
+- Blender: enable GPU in Preferences > System (OptiX on Nvidia, HIP on AMD) before the Cycles settings; Shift+` flies the camera in camera view.
+- Studio lighting: Lighting service for outdoor scenes; he rates Blender lighting above Roblox but says Studio can still work.
 
 ## Mistakes to avoid
 - More than 4 focus points; props that compete with the hero.
