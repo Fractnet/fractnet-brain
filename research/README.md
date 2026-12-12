@@ -102,6 +102,8 @@ Naming: lowercase kebab-case slug of the topic, no dates or channel names in the
 - [[research/videos/service-project-structure|service-project-structure]]: Leif. Singleton client/server services, code-made remotes, UI initializer, core packages (Signal, Charm, Sift, Janitor). 5/10.
 - [[research/videos/dataservice-profilestore-wrapper|dataservice-profilestore-wrapper]]: Leif. ProfileStore wrapper with auto replication and path signals; copy the Studio-only "view another user's data" debug switch; repo stale since Feb 2026. 5/10.
 - [[research/videos/luau-oop-private-fields|luau-oop-private-fields]]: KatanaBladeHD. OOP basics plus weak-keyed private-field table, private ≠ security, faked overloads; our composition rule still wins. 4/10.
+- [[research/videos/idea-search-gap-methods|idea-search-gap-methods]]: Tizzy. Five gap finders: keyword volume + Roblox autosuggest, itch.io before Steam, theme × genre, rising type, mechanic onto a new spine. 6/10.
+- [[research/sources/rblxdevs-discord-playbook|rblxdevs-discord-playbook]]: Jay/Paxton. Ads buy data; 5-min first-session retention 60%+; want-to + reason-to retention; ARPDAU over conversion; valuation = daily revenue × risk window. 5/10.
 
 ## Video template
 
