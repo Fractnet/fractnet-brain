@@ -107,6 +107,7 @@ Naming: lowercase kebab-case slug of the topic, no dates or channel names in the
 - [[research/videos/algorithm-shifts-video-gate-ads|algorithm-shifts-video-gate-ads]]: rasdev. Gameplay video on RFY tiles (+39% playtime, one game), Engagement ad goal needs a manual stop, Standout form; 100-player gate unconfirmed. 5/10.
 - [[research/videos/realistic-lighting-quick-pass|realistic-lighting-quick-pass]]: Ice Guy. HDRI sky aimed via SkyboxOrientation, blue ambient vs warm ColorShift_Top; low-threshold bloom conflicts with ours. 4/10.
 - [[research/videos/roblox-algorithm-big-three-benchmarks|roblox-algorithm-big-three-benchmarks]]: Arow. One ~1-2K CCU game at ~84th %ile on playtime, payer conversion and D7; conversion isn't the top signal; skip cheap dev-product spam. 4/10.
+- [[research/videos/rivals-launch-onboarding-iteration|rivals-launch-onboarding-iteration]]: Roblox Creators (Nosniy Games). 5-min test map became RIVALS; silent launch, perf fix, ads + onboarding loop (spawn at pads, big Play button, staged UI); one identity per weapon. 5/10.
 
 ## Video template
 
